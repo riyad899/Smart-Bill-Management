@@ -1,0 +1,40 @@
+@keyframes dish-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-dish-round {
+  animation: dish-spin 16s linear infinite;
+}
+
+.animate-mask-updown {
+  animation: mask-updown 3s ease-in-out infinite alternate;
+}
+
+@keyframes mask-updown {
+  0% {
+    transform: translateY(-30px);
+  }
+  100% {
+    transform: translateY(10px);
+  }
+}
+
+.animate-home-title {
+  animation: fade-in-up 1.2s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+@keyframes fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

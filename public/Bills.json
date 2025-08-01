@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "bill_type": "electricity",
+    "icon": "https://cdn-icons-png.flaticon.com/512/1046/1046857.png",
+    "organization": "DESCO",
+    "amount": 1890,
+    "due-date": "2025-03-22T06:57:58.110Z"
+  },
+  {
+    "id": 2,
+    "bill_type": "gas",
+    "icon": "https://cdn-icons-png.flaticon.com/512/2933/2933897.png",
+    "organization": "Titas Gas",
+    "amount": 1488,
+    "due-date": "2025-03-28T06:57:58.110Z"
+  },
+  {
+    "id": 3,
+    "bill_type": "water",
+    "icon": "https://cdn-icons-png.flaticon.com/512/727/727803.png",
+    "organization": "WASA",
+    "amount": 960,
+    "due-date": "2025-03-25T06:57:58.110Z"
+  },
+  {
+    "id": 4,
+    "bill_type": "internet",
+    "icon": "https://cdn-icons-png.flaticon.com/512/483/483356.png",
+    "organization": "Link3",
+    "amount": 1200,
+    "due-date": "2025-04-01T06:57:58.110Z"
+  },
+  {
+    "id": 5,
+    "bill_type": "telephone",
+    "icon": "https://cdn-icons-png.flaticon.com/512/2920/2920214.png",
+    "organization": "BTCL",
+    "amount": 640,
+    "due-date": "2025-03-30T06:57:58.110Z"
+  }
+]
